@@ -17,4 +17,4 @@
 
 _GitHub Actions가 세션 간 공통 키워드·피벗을 추출해 여기에 추가 예정._
 
-_generated: 2026-12-09 01:20 UTC_
+_generated: 2026-12-10 05:46 UTC_
